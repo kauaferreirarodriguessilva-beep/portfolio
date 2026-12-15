@@ -1,0 +1,1 @@
+var e=`Olá, Professor Ryan! Vim pelo site da Sertão Fight. Queria saber o valor da mensalidade e as formas de pagamento.`,t=e=>`Oi, ${e.trim().split(/\s+/)[0]}! Tudo certo? Aqui é da Sertão Fight. Passando para falar sobre a sua mensalidade. Me chama aqui quando puder. Oss!`;export{t as n,e as t};

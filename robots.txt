@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /painel
+Disallow: /entrar
+Disallow: /conta
+Disallow: /gerente
+Disallow: /redefinir-senha
+Disallow: /presenca
