@@ -1,0 +1,1 @@
+import{Cn as e,vn as t}from"./index-D8hHsHdU.js";import{n}from"./sessao-CaLUZm4b.js";var r=t();function i(){return(0,r.jsx)(n,{children:(0,r.jsx)(e,{})})}export{i as default};
