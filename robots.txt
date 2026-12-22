@@ -6,3 +6,5 @@ Disallow: /conta
 Disallow: /gerente
 Disallow: /redefinir-senha
 Disallow: /presenca
+
+Sitemap: https://sertaofight.com.br/sitemap.xml
