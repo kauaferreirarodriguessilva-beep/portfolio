@@ -1,0 +1,1 @@
+import{Dn as e,Sn as t}from"./index-2Nf0BdKn.js";import{n}from"./sessao-FiK_HvhC.js";var r=t();function i(){return(0,r.jsx)(n,{children:(0,r.jsx)(e,{})})}export{i as default};
